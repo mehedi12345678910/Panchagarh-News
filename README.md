@@ -1,16 +1,40 @@
-# React + Vite
+# 📰 Panchagarh News – Modern News Portal
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**Panchagarh News** হলো একটি আধুনিক, রেসপনসিভ এবং ইউজার-ফ্রেন্ডলি নিউজ পোর্টাল অ্যাপ্লিকেশন। এটি মূলত উত্তরবঙ্গের খবরের ওপর ভিত্তি করে তৈরি করা হয়েছে, যেখানে ব্যবহারকারীরা বিভিন্ন ক্যাটাগরির সংবাদ অত্যন্ত দ্রুত এবং সুন্দর ইন্টারফেসে পড়তে পারবেন।
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## ✨ ফিচারসমূহ (Features)
 
-## React Compiler
+- ⚡ **Dynamic Category Filtering:** বাংলাদেশ, আন্তর্জাতিক, প্রযুক্তি এবং খেলাধুলার মতো বিভিন্ন ক্যাটাগরিতে সংবাদ দেখার সুবিধা।
+- 🔍 **Real-time Search:** সংবাদের শিরোনাম দিয়ে তাৎক্ষণিক সংবাদ খুঁজে বের করার ব্যবস্থা।
+- 🕒 **Live Date Display:** বাংলা ফরম্যাটে বর্তমান তারিখ ও বার স্বয়ংক্রিয়ভাবে প্রদর্শিত হয়।
+- 📑 **Wishlist/Bookmark:** পছন্দের সংবাদগুলো পরবর্তীতে পড়ার জন্য বুকমার্ক করে রাখার সুবিধা।
+- 🛰️ **Breaking News Ticker:** চলমান খবরের আপডেট পেতে স্ক্রললিং ব্রেকিং নিউজ বার।
+- 📺 **Live TV Widget:** সরাসরি সম্প্রচার দেখার জন্য আকর্ষণীয় লাইভ টিভি সেকশন।
+- 📱 **Fully Responsive:** মোবাইল, ট্যাবলেট এবং ডেস্কটপ—সব ডিভাইসেই এটি চমৎকারভাবে কাজ করে।
+- 🎨 **Skeleton Loading:** ডাটা লোড হওয়ার সময় ইউজার এক্সপেরিয়েন্স ভালো রাখতে আধুনিক স্কেলিটন অ্যানিমেশন।
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🛠 প্রযুক্তি (Technologies Used)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+এই প্রজেক্টটিতে ব্যবহার করা হয়েছে:
+
+- **React.js** – ইউজার ইন্টারফেস তৈরির জন্য।
+- **Tailwind CSS** – দ্রুত এবং কাস্টম ডিজাইনের জন্য।
+- **Lucide Icons / Emojis** – ইন্টারফেসকে আরও প্রাণবন্ত করতে।
+- **JavaScript (ES6+)** – লজিক এবং ফিল্টারিংয়ের জন্য।
+
+---
+
+## 📸 স্ক্রিনশট (Preview)
+
+> **প্যাঞ্চগড় নিউজ ইন্টারফেস:**
+> ![Preview](https://images.unsplash.com/photo-1504711432869-efd597cdd042?auto=format&fit=crop&q=80&w=1000)
+
+
+---
+
+
+
